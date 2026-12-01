@@ -59,7 +59,6 @@ const SITE = [
 
   { section: 'Interview prep', crumb: 'Interview prep' },
   { file: 'prep-checklist.html', title: 'Interview checklist', icon: 'list-check' },
-  { file: 'roadmap.html', title: 'Architecture roadmap', icon: 'signpost-split' },
 
   { section: 'Reading list', crumb: 'Reading list' },
   { file: 'books.html', title: 'Recommended books', icon: 'journal-bookmark' },
